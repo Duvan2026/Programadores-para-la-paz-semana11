@@ -1,0 +1,9 @@
+La interfaz principal tendrá en la parte superior un formulario para crear una causa, donde cualquier vecino podrá escribir el título y la descripción del problema de su comunidad.
+
+Justo debajo estará la vista de causas disponibles, que mostrará una lista organizada con todas las solicitudes y reportes que la gente ha publicado.
+
+Cada causa de la lista incluirá un botón para apoyar una causa, permitiendo que otros usuarios sumen su respaldo con un solo clic.
+
+Al lado de ese botón se mostrará un contador de apoyos, el cual indicará visualmente cuántas personas se han unido a la misma petición para medir su relevancia.
+
+Todo el diseño será muy limpio y fácil de usar, garantizando que sea accesible para todos los ciudadanos y protegiendo siempre sus datos privados.

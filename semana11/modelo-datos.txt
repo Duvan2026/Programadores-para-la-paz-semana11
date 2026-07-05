@@ -1,0 +1,18 @@
+Entidad: Reporte
+Campos:
+- id_reporte: Número único para identificar la queja.
+- titulo: Un nombre corto que resuma el problema.
+- descripcion: El detalle de lo que está pasando en la comunidad.
+- ubicacion: La dirección exacta o coordenadas de la zona afectada.
+- estado: Si el caso está pendiente, en revisión o ya se solucionó.
+- fecha_registro: Cuándo se creó el reporte.
+Propósito: Guardar de manera organizada todos los problemas o daños que la gente reporta en el barrio para poder hacerles seguimiento y ver cuáles son los más urgentes.
+
+Entidad: Usuario
+Campos:
+- id_usuario: Código único para cada persona.
+- nombre: Nombre y apellido del usuario.
+- correo: Email de contacto para el registro.
+- rol: El tipo de usuario, por ejemplo, si es un ciudadano o un veedor.
+- telegram_id: El código de su chat de Telegram para mandarle las alertas.
+Propósito: Identificar a las personas que usan la plataforma, controlar a qué funciones tienen acceso según su rol y saber a dónde enviar las notificaciones automáticas.

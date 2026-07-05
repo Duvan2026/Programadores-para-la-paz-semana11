@@ -1,0 +1,9 @@
+Una plataforma de participación ciudadana necesita una base de datos para almacenar y consultar de forma organizada las causas de la comunidad. 
+Sin este sistema estructurado, los reportes se perderían y sería imposible hacer un seguimiento real o medir el histórico de los problemas. 
+Por otro lado, la autenticación de usuarios es vital para saber con certeza quiénes están interactuando y aportando en el sistema. 
+Esto ayuda a evitar perfiles falsos, previene el spam y asegura que las votaciones o apoyos a las causas sean legítimos. 
+Finalmente, la protección de información es una obligación ética y legal para cuidar la privacidad y seguridad de los ciudadanos participantes. 
+Si se filtraran datos sensibles como correos o identidades, las personas podrían sufrir represalias o ser blanco de estafas digitales. 
+La seguridad técnica es lo que realmente genera un entorno de confianza donde los vecinos se sienten tranquilos de alzar su voz. 
+Al combinar estas tres tecnologías, la plataforma pasa de ser un simple sitio web a una herramienta seria, democrática y transparente. 
+En conclusión, esta infraestructura sólida es el pilar que garantiza que la veeduría comunitaria sea un proceso seguro, duradero y de alto impacto.

@@ -1,0 +1,9 @@
+El login es el proceso donde un usuario ingresa sus credenciales para demostrar su identidad y entrar a la aplicación.
+ 
+Es fundamental proteger ciertas rutas porque no todos los usuarios deben tener acceso a las mismas funciones o configuraciones del sistema. 
+Por ejemplo, un ciudadano común no debería poder modificar los reportes de otros ni entrar al panel de administración.
+ 
+Además, existen datos sensibles que bajo ninguna circunstancia pueden exponerse públicamente para cuidar la privacidad de la comunidad. 
+Esta información incluye contraseñas, correos electrónicos, números de identificación y ubicaciones exactas de las personas. 
+Proteger estas rutas y datos evita hackeos, suplantaciones de identidad y filtraciones malintencionadas que pongan en riesgo a los usuarios. 
+En resumen, la autenticación garantiza que la plataforma sea un espacio seguro, ordenado y confiable para la participación ciudadana.
